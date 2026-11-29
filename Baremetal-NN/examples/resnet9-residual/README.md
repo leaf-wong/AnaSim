@@ -1,19 +1,25 @@
-# MLP Example
+# ResNet-9 Example
 
-An example MLP network with three fully-connected layers.
+An example ResNet network with eight conv layers and one fully-connected layer.
 
 ## Initial setup
 
 ```bash
-mkdir ./example/mlp/build/
-cd ./example/mlp/build/
+mkdir ./example/resnet9-residual/build/
+cd ./example/resnet9-residual/build/
 cmake ..
 ```
 
-## Generating model weights
+## Quantization and Error-Aware Training module
+
+
+cd ./example/resnet9-residual/module_unfixed_sample_error.py
+
+
+## Generating random model weights
 
 ```bash
-cd ./example/mlp/
+cd ./example/resnet9-residual/
 python ./scripts/run.py
 ```
 
@@ -22,7 +28,7 @@ The script will generate a `model.pth` file and a `model.bin` file.
 ## Compiling and running the program
 
 ```bash
-cd ./example/mlp/build/
+cd ./example/resnet9-residual/build/
 cmake --build . && ./mlp
 ```
 
