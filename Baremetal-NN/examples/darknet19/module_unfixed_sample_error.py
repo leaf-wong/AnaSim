@@ -1276,6 +1276,7 @@ class QConvBNReLU(QModule):
                 partial = add_error_by_value(partial, AACIM_error_vector)
 
             out = partial if out is None else out + partial
+            out = add_error_by_value_act(out, AMEM_error_vector)
             out = out.clamp_(-2.**(self.act_num_bits-1), 2.**(self.act_num_bits-1)-1.)#.round_() # amem refresh
             if chunk_index == 2:
                 out = out.round_()
