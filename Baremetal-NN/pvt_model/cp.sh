@@ -1,0 +1,100 @@
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/TTGlobalCorner_LocalMC/test.lis_25_1.mt0.csv ./pvt_model/AMEM_test.lis_TT_25_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/TTGlobalCorner_LocalMC/test.lis_-20_1.mt0.csv ./pvt_model/AMEM_test.lis_TT_-20_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/TTGlobalCorner_LocalMC/test.lis_85_1.mt0.csv ./pvt_model/AMEM_test.lis_TT_85_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/TTGlobalCorner_LocalMC/test.lis_25_1.1.mt0.csv ./pvt_model/AMEM_test.lis_TT_25_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/TTGlobalCorner_LocalMC/test.lis_-20_1.1.mt0.csv ./pvt_model/AMEM_test.lis_TT_-20_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/TTGlobalCorner_LocalMC/test.lis_85_1.1.mt0.csv ./pvt_model/AMEM_test.lis_TT_85_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/TTGlobalCorner_LocalMC/test.lis_25_0.9.mt0.csv ./pvt_model/AMEM_test.lis_TT_25_0.9.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/TTGlobalCorner_LocalMC/test.lis_-20_0.9.mt0.csv ./pvt_model/AMEM_test.lis_TT_-20_0.9.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/TTGlobalCorner_LocalMC/test.lis_85_0.9.mt0.csv ./pvt_model/AMEM_test.lis_TT_85_0.9.mt0.csv
+
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SSGlobalCorner_LocalMC/test.lis_25_1.mt0.csv ./pvt_model/AMEM_test.lis_SS_25_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SSGlobalCorner_LocalMC/test.lis_-20_1.mt0.csv ./pvt_model/AMEM_test.lis_SS_-20_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SSGlobalCorner_LocalMC/test.lis_85_1.mt0.csv ./pvt_model/AMEM_test.lis_SS_85_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SSGlobalCorner_LocalMC/test.lis_25_1.1.mt0.csv ./pvt_model/AMEM_test.lis_SS_25_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SSGlobalCorner_LocalMC/test.lis_-20_1.1.mt0.csv ./pvt_model/AMEM_test.lis_SS_-20_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SSGlobalCorner_LocalMC/test.lis_85_1.1.mt0.csv ./pvt_model/AMEM_test.lis_SS_85_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SSGlobalCorner_LocalMC/test.lis_25_0.9.mt0.csv ./pvt_model/AMEM_test.lis_SS_25_0.9.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SSGlobalCorner_LocalMC/test.lis_-20_0.9.mt0.csv ./pvt_model/AMEM_test.lis_SS_-20_0.9.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SSGlobalCorner_LocalMC/test.lis_85_0.9.mt0.csv ./pvt_model/AMEM_test.lis_SS_85_0.9.mt0.csv
+
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FFGlobalCorner_LocalMC/test.lis_25_1.mt0.csv ./pvt_model/AMEM_test.lis_FF_25_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FFGlobalCorner_LocalMC/test.lis_-20_1.mt0.csv ./pvt_model/AMEM_test.lis_FF_-20_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FFGlobalCorner_LocalMC/test.lis_85_1.mt0.csv ./pvt_model/AMEM_test.lis_FF_85_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FFGlobalCorner_LocalMC/test.lis_25_1.1.mt0.csv ./pvt_model/AMEM_test.lis_FF_25_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FFGlobalCorner_LocalMC/test.lis_-20_1.1.mt0.csv ./pvt_model/AMEM_test.lis_FF_-20_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FFGlobalCorner_LocalMC/test.lis_85_1.1.mt0.csv ./pvt_model/AMEM_test.lis_FF_85_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FFGlobalCorner_LocalMC/test.lis_25_0.9.mt0.csv ./pvt_model/AMEM_test.lis_FF_25_0.9.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FFGlobalCorner_LocalMC/test.lis_-20_0.9.mt0.csv ./pvt_model/AMEM_test.lis_FF_-20_0.9.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FFGlobalCorner_LocalMC/test.lis_85_0.9.mt0.csv ./pvt_model/AMEM_test.lis_FF_85_0.9.mt0.csv
+
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SFGlobalCorner_LocalMC/test.lis_25_1.mt0.csv ./pvt_model/AMEM_test.lis_SF_25_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SFGlobalCorner_LocalMC/test.lis_-20_1.mt0.csv ./pvt_model/AMEM_test.lis_SF_-20_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SFGlobalCorner_LocalMC/test.lis_85_1.mt0.csv ./pvt_model/AMEM_test.lis_SF_85_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SFGlobalCorner_LocalMC/test.lis_25_1.1.mt0.csv ./pvt_model/AMEM_test.lis_SF_25_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SFGlobalCorner_LocalMC/test.lis_-20_1.1.mt0.csv ./pvt_model/AMEM_test.lis_SF_-20_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SFGlobalCorner_LocalMC/test.lis_85_1.1.mt0.csv ./pvt_model/AMEM_test.lis_SF_85_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SFGlobalCorner_LocalMC/test.lis_25_0.9.mt0.csv ./pvt_model/AMEM_test.lis_SF_25_0.9.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SFGlobalCorner_LocalMC/test.lis_-20_0.9.mt0.csv ./pvt_model/AMEM_test.lis_SF_-20_0.9.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/SFGlobalCorner_LocalMC/test.lis_85_0.9.mt0.csv ./pvt_model/AMEM_test.lis_SF_85_0.9.mt0.csv
+
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FSGlobalCorner_LocalMC/test.lis_25_1.mt0.csv ./pvt_model/AMEM_test.lis_FS_25_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FSGlobalCorner_LocalMC/test.lis_-20_1.mt0.csv ./pvt_model/AMEM_test.lis_FS_-20_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FSGlobalCorner_LocalMC/test.lis_85_1.mt0.csv ./pvt_model/AMEM_test.lis_FS_85_1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FSGlobalCorner_LocalMC/test.lis_25_1.1.mt0.csv ./pvt_model/AMEM_test.lis_FS_25_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FSGlobalCorner_LocalMC/test.lis_-20_1.1.mt0.csv ./pvt_model/AMEM_test.lis_FS_-20_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FSGlobalCorner_LocalMC/test.lis_85_1.1.mt0.csv ./pvt_model/AMEM_test.lis_FS_85_1.1.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FSGlobalCorner_LocalMC/test.lis_25_0.9.mt0.csv ./pvt_model/AMEM_test.lis_FS_25_0.9.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FSGlobalCorner_LocalMC/test.lis_-20_0.9.mt0.csv ./pvt_model/AMEM_test.lis_FS_-20_0.9.mt0.csv
+cp /vlsidl/projectsc4/elwood/hspice/AMEM_MACRO_postsim/result/FSGlobalCorner_LocalMC/test.lis_85_0.9.mt0.csv ./pvt_model/AMEM_test.lis_FS_85_0.9.mt0.csv
+
+#cp  /vlsidl/projects0/aacimv2/hspice_mj/rw_2_tt/corner_results/T+25C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_TT_25_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_tt/corner_results/T+25C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_TT_25_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_tt/corner_results/T-20C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_TT_-20_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_tt/corner_results/T+85C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_TT_85_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_tt/corner_results/T+25C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_TT_25_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_tt/corner_results/T-20C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_TT_-20_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_tt/corner_results/T+85C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_TT_85_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_tt/corner_results/T+25C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_TT_25_0.9.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_tt/corner_results/T-20C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_TT_-20_0.9.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_tt/corner_results/T+85C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_TT_85_0.9.mt0.csv
+
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ss/corner_results/T+25C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_SS_25_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ss/corner_results/T-20C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_SS_-20_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ss/corner_results/T+85C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_SS_85_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ss/corner_results/T+25C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_SS_25_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ss/corner_results/T-20C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_SS_-20_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ss/corner_results/T+85C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_SS_85_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ss/corner_results/T+25C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_SS_25_0.9.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ss/corner_results/T-20C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_SS_-20_0.9.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ss/corner_results/T+85C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_SS_85_0.9.mt0.csv
+
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ff/corner_results/T+25C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_FF_25_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ff/corner_results/T-20C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_FF_-20_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ff/corner_results/T+85C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_FF_85_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ff/corner_results/T+25C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_FF_25_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ff/corner_results/T-20C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_FF_-20_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ff/corner_results/T+85C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_FF_85_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ff/corner_results/T+25C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_FF_25_0.9.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ff/corner_results/T-20C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_FF_-20_0.9.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_ff/corner_results/T+85C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_FF_85_0.9.mt0.csv
+
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_sf/corner_results/T+25C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_SF_25_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_sf/corner_results/T-20C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_SF_-20_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_sf/corner_results/T+85C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_SF_85_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_sf/corner_results/T+25C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_SF_25_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_sf/corner_results/T-20C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_SF_-20_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_sf/corner_results/T+85C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_SF_85_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_sf/corner_results/T+25C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_SF_25_0.9.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_sf/corner_results/T-20C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_SF_-20_0.9.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_sf/corner_results/T+85C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_SF_85_0.9.mt0.csv
+
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_fs/corner_results/T+25C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_FS_25_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_fs/corner_results/T-20C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_FS_-20_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_fs/corner_results/T+85C_VNOM/test.lis.mt0 ./pvt_model/AACIM_test.lis_FS_85_1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_fs/corner_results/T+25C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_FS_25_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_fs/corner_results/T-20C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_FS_-20_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_fs/corner_results/T+85C_VHIGH/test.lis.mt0 ./pvt_model/AACIM_test.lis_FS_85_1.1.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_fs/corner_results/T+25C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_FS_25_0.9.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_fs/corner_results/T-20C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_FS_-20_0.9.mt0.csv
+cp  /vlsidl/projects0/aaimcsr/hspice/CHIP_array_1x1_out4b_260709_Tclk15n_MC_PVT_fs/corner_results/T+85C_VLOW/test.lis.mt0 ./pvt_model/AACIM_test.lis_FS_85_0.9.mt0.csv
