@@ -12,8 +12,7 @@ cmake ..
 
 ## Quantization and Error-Aware Training module
 
-
-cd ./example/resnet9-residual/module_unfixed_sample_error.py
+./example/resnet9-residual/module_unfixed_sample_error.py
 
 
 ## Generating random model weights
